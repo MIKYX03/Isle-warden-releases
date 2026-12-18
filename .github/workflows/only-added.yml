@@ -1,4 +1,7 @@
 # Turns red when an old entry of the list was changed or removed. It uses no other people's actions.
+# The check itself is taken from the state BEFORE the change (the old tip of the branch, or the base of a pull request), so a change
+# cannot bring a checker of its own. Without such a state (the first push, or it can't be fetched) the pushed one runs, and the
+# repo's ruleset (no force pushes, no deleting the branch) is what keeps the old entries.
 name: Entries are only added
 on:
   push:
@@ -12,9 +15,18 @@ jobs:
       - name: Compare every change since the beginning
         env:
           FORCED: ${{ github.event.forced }}
+          BEFORE: ${{ github.event.before || github.event.pull_request.base.sha }}
         run: |
           git clone --quiet "https://github.com/$GITHUB_REPOSITORY.git" list
           cd list
           git fetch --quiet origin "$GITHUB_REF"
           git checkout --quiet FETCH_HEAD
-          node .github/only-added.mjs
+          CHECK=.github/only-added.mjs
+          if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            git fetch --quiet origin "$BEFORE" 2>/dev/null || true
+            if git show "$BEFORE:.github/only-added.mjs" > "$RUNNER_TEMP/only-added.mjs" 2>/dev/null; then
+              CHECK="$RUNNER_TEMP/only-added.mjs"
+              echo "Checker taken from $BEFORE (the state before this change)."
+            fi
+          fi
+          node "$CHECK"
