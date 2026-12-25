@@ -22,3 +22,9 @@ The newest is at the end. Entries are only added, never changed or removed. How 
 | 0.1.18 | 2026-12-19 | Isle-Warden-Bot-update-0.1.18.zip.sig | 315 | `f5dc5d1246aa5e644dc711219bd7e4a5302f4f6314f289dde1ea95d50668ca62` |
 | 0.1.18 | 2026-12-19 | Isle-Warden-Bot-0.1.18.zip | 73417883 | `f5364d3e154c3c126520e0c6d8ecd90ef40a0b4c522402ed01eaabef3e9ee1d4` |
 | 0.1.18 | 2026-12-19 | Isle-Warden-Bot-0.1.18.zip.sig | 308 | `076e3bc20fdf9ce5f5d87ef2c8f4c28a86a5f1ac8f8e8f7eaeafc2654ad6d29d` |
+| 0.1.19 | 2026-12-25 | Isle Warden Setup 0.1.19.exe | 221963566 | `d686bdffe3863e12dd99491fc4679f7c971f19d587c2b483b02490c2316339f0` |
+| 0.1.19 | 2026-12-25 | Isle Warden Setup 0.1.19.exe.sig | 310 | `5b54144dc4c14b1119b204efc48c55baf285678ee8dc01a0d04dd1b6e311342b` |
+| 0.1.19 | 2026-12-25 | Isle-Warden-Bot-update-0.1.19.zip | 40534885 | `d0f4c682b238eeef9ac9a5ee38f7a082f5cabb5f8877e4061d2bde622d1e2f0c` |
+| 0.1.19 | 2026-12-25 | Isle-Warden-Bot-update-0.1.19.zip.sig | 315 | `c9adc5e6e536c66aa326a91960cc03d87feae99a78526afa8656fb83379c0550` |
+| 0.1.19 | 2026-12-25 | Isle-Warden-Bot-0.1.19.zip | 76119973 | `812a361f90ca9295cb26c9ff43569e548373480efe3fa660127a5e4f9c609125` |
+| 0.1.19 | 2026-12-25 | Isle-Warden-Bot-0.1.19.zip.sig | 308 | `cfed2808bd230816bebbea083e9c7cfc1f576766b26bbd8967455bba32f88511` |
